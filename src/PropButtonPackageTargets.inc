@@ -1,0 +1,11 @@
+// Placements of VRHelper_InteractionPackage_Button in the installed templates.
+    {0x1633F3D317591406ULL, "Hokkaido_Activator_Fire"},
+    {0x1C95653FB9545BE6ULL, "Colorado_Limo_Extraction_Button"},
+    {0x1DE0177A6651C81FULL, "Colorado_RamCart_Button"},
+    {0x353BDD0531A1CAB8ULL, "Tutorial_VR_Button_Open"},
+    {0x3C298A5E5098C8BAULL, "Tutorial_End_Mission"},
+    {0x8DAD3AD0CCC5D4EEULL, "Miami_CarLift_button"},
+    {0x8E3F22D1FC71FE85ULL, "Colorado_CarLift"},
+    {0xA499B373E5C6E127ULL, "Tutorial_VR_Button_Next"},
+    {0xBF86C61EB5C58C1DULL, "Tutorial_VR_Exit_Button"},
+    {0xD80AA27BFBCCC352ULL, "Tutorial_VR_Button_Wake_Up"},
